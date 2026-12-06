@@ -2,6 +2,7 @@ import "./globals.css"
 import Thread from "@/components/Thread/Thread";
 
 function Home() {
+  //スレッドたちの配列
   const threads = [
     {
       id: 1,
@@ -22,6 +23,7 @@ function Home() {
   ];
   return (
     <div className="p-4">
+      {/*　スレッド一覧の表示　*/}
       {threads.map((thread) => (
         <Thread
           key={thread.id}
