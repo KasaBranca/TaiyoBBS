@@ -10,7 +10,7 @@ export default function Thread(props: {
     URL: string;
 }) {
     return (
-        < main >
+        < div >
             <Link href={props.URL}>
                 < Card className="w-full gap-1 rounded-lg border p-6
             hover:bg-[#f5f5f5]
@@ -25,6 +25,6 @@ export default function Thread(props: {
                 </Card >
             </Link>
             <Separator className="my-4" />
-        </main >
+        </div >
     )
 }
