@@ -6,41 +6,40 @@ export default function Header() {
             <body>
                 <header className="
         flex items-center justify-between 
-        border-b p-4 
-        bg-[#0d0f0f]">
+        border-b-[0.1px] px-4 h-16
+        bg-blue[#121211]">
                     <Link href="/" className="flex items-center gap-2">
-                        <h1 className="text-3xl font-bold tracking-widestß text-white">
-                            Taiyo BBS
+                        <h1 className="text-3xl font-thin tracking-[0.1em] text-white">
+                            Taiyo-Chanel
                         </h1>
                     </Link>
                     <nav className="
-           flex gap-6
-           text-xl text-white">
+           flex
+           text-xl text-white
+           h-full
+           items-center">
                         <Link href="/" className="
             px-3
-            py-1
-            hover:text-black
-            hover:px-3
-            hover:bg-white
-            hover:rounded-full">
+            h-full
+            hover:bg-[#262626]
+            flex
+            items-center">
                             Home
                         </Link>
                         <Link href="/threads" className="
-            px-3
-            py-1
-            hover:text-black
-            hover:px-3
-            hover:bg-white
-            hover:rounded-full">
+           px-3
+            h-full
+            hover:bg-[#262626]
+            flex
+            items-center">
                             Threads
                         </Link>
                         <Link href="/login" className="
-            px-3
-            py-1
-            hover:text-black
-            hover:px-3
-            hover:bg-white
-            hover:rounded-full">
+           px-3
+            h-full
+            hover:bg-[#262626]
+            flex
+            items-center">
                             Login
                         </Link>
                     </nav>

@@ -1,29 +1,33 @@
-import { Card } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { User } from "lucide-react";
 import Link from "next/link";
 type ResuProps = {
-    key: number;
+    id: number;
     name: string;
     date: string;
     content: string;
 };
-export default function Resu({ key, name, date, content }: ResuProps) {
+export default function Resu({ id, name, date, content }: ResuProps) {
     return (
         <div>
-            {/* 名前・日付 */}
-            <div className="flex items-center gap-4 pt-4">
-                <div className="flex items-center gap-1">
-                    <User size={18} />
-                    <p>{name}</p>
-                </div>
-                <p>{date}</p>
+            {/* ID・名前・日付 */}
+
+            <div className="flex items-center gap-2 ">
+                <p className="text-muted-foreground">{id}.</p>
+                <Badge className="h-8 bg-background">
+                    <div className="flex items-center gap-1">
+                        <p className="text-muted-foreground">{name}</p>
+                    </div>
+                </Badge>
+                <p className="text-muted-foreground">{date}</p>
             </div>
+
             {/* 投稿内容 */}
             <div className="py-4">
-                <p>{content}</p>
+                <p className="text-white">{content}</p>
             </div>
-            <Separator />
+            <Separator className="mb-5 bg-input" />
         </div >
     )
 }

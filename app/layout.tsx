@@ -3,7 +3,7 @@ import Header from "../components/Header";
 import "./globals.css";
 import { Geist } from "next/font/google";
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
 
 
 export default function RootLayout({
@@ -13,6 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <div>
+      <body className="bg-background"></body>
       <Header />
       {children}
     </div>
