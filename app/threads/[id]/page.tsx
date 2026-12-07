@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
 import { MessageCircle } from "lucide-react";
 import Resu from "@/components/Thread/Resu";
+
 export default function ContextOfThread() {
     return (
         <div className="p-4">
